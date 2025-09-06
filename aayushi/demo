@@ -1,0 +1,14 @@
+<html>
+<head>
+    <title>My First Webpage</title>
+</head>
+<body background="image.png">
+    <h1>Welcome to My First Webpage!</h1>
+    <p>This is a simple HTML page for beginners.</p>
+    <ul>
+        <li>Learn HTML basics</li>
+        <li>Create your own website</li>
+        <li>Have fun coding!</li>
+    </ul>
+</body>
+</html>
