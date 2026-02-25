@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MyBazarShop - Indian Home</title>
+    <style>
+        /* Reset and basic styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #fff8f0;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: #e53935; /* Indian red */
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            font-family: 'Georgia', serif;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ffc107; /* Amber */
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1570508772609-9ac3cfa9b74e?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            background: rgba(229, 57, 53, 0.8);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        /* Categories Section */
+        .categories {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 30px;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+        }
+
+        .category-card h3 {
+            padding: 15px;
+            text-align: center;
+            font-weight: 600;
+            color: #e53935;
+        }
+
+        /* Featured Products */
+        .featured {
+            background: #fff3e0;
+            padding: 40px 20px;
+        }
+
+        .featured h2 {
+            text-align: center;
+            font-size: 2.6rem;
+            margin-bottom: 30px;
+            color: #d84315;
+            font-family: 'Georgia', serif;
+        }
+
+        .products {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 15px;
+        }
+
+        .product-info h4 {
+            color: #bf360c;
+            font-family: 'Georgia', serif;
+            margin-bottom: 10px;
+        }
+
+        .product-info p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 15px;
+            min-height: 40px;
+        }
+
+        .product-info .price {
+            font-weight: 700;
+            color: #d84315;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #b71c1c;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .hero h1 {
+                font-size: 2rem;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header> 
+    <div class="logo">MyBazarShop</div>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="Groceries Page.html">Groceries</a></li>
+            <li><a href="Spices Page.html">Spices</a></li>
+            <li><a href="Clothing Page.html">Clothing</a></li>
+            <li><a href="Contact Page.html">Contact</a></li>
+            <li><a href="Customer Reviews Page.html">Costomer Reviews</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to MyBazarShop</h1>
+</section>
+
+<section class="categories">
+    <div class="category-card">
+        <img src="https://static.vecteezy.com/system/resources/previews/024/692/064/non_2x/ai-generated-ai-generative-set-of-different-indian-spices-for-meny-food-tasty-graphic-art-photo.jpg" alt="Spices"/>
+        <h3>Spices</h3>
+    </div>
+    <div class="category-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1XduSHpxPu5ozIZ_SCdsxOoQ_d8aIbGQNMw&s" alt="Groceries" />
+        <h3>Groceries</h3>
+    </div>
+    <div class="category-card">
+        <img src="https://img.freepik.com/free-photo/fast-fashion-concept-with-pile-clothing_23-2150871333.jpg?semt=ais_hybrid&w=740" alt="Clothing" />
+        <h3>Clothing</h3>
+    </div>
+    <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=60" alt="Handicrafts" />
+        <h3>Handicrafts</h3>
+    </div>
+</section>
+
+<section class="featured">
+    <h2>Featured Products</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAoxQJCJLiwZatuD2pi7sCdUzU8iTqBxc_4g&s" alt="Turmeric Powder" />
+            <div class="product-info">
+                <h4>Turmeric Powder</h4>
+                <p>Pure and fresh Indian turmeric for your daily cooking needs.</p>
+                <div class="price">₹120</div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://media.istockphoto.com/id/519309790/photo/pile-of-raw-basmati-rice-with-a-spoon.jpg?s=612x612&w=0&k=20&c=A9A87HykypkOo5qLMQm6bZjBQn83NE1NHMppw8-6Tnc=" alt="Basmati Rice" />
+            <div class="product-info">
+                <h4>Basmati Rice</h4>
+                <p>Long grain aromatic basmati rice from the foothills of Himalayas.</p>
+                <div class="price">₹250</div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2021/3/VR/LG/TM/122041523/silk-saree.jpeg" alt="Traditional Saree" />
+            <div class="product-info">
+                <h4>Traditional Saree</h4>
+                <p>Elegant silk saree with beautiful Indian embroidery work.</p>
+                <div class="price">₹3,500</div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?auto=format&fit=crop&w=600&q=60" alt="Handicraft Decor" />
+            <div class="product-info">
+                <h4>Handicraft Decor</h4>
+                <p>Beautiful Indian handicrafts to beautify your home.</p>
+                <div class="price">₹900</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 MyBazarShop. All Rights Reserved.</p>
+</footer>
+
+</body>
